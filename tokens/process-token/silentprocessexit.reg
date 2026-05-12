@@ -1,0 +1,19 @@
+Windows Registry Editor Version 5.00
+
+; Traditional approach: uses Windows SilentProcessExit to detect mimikatz.exe launch.
+; NOTE: This method is unreliable in SSH/non-interactive sessions.
+;       Use monitor.ps1 (WMI-based) for SSH-compatible monitoring instead.
+;
+; HOW TO USE:
+;   1. Replace <CANARY_DNS_HOSTNAME> with the DNS token hostname from canarytokens.org.
+;   2. Double-click this file (or run: regedit /s silentprocessexit.reg) as Administrator.
+;
+; The MonitorProcess command runs a hidden PowerShell that performs a DNS lookup
+; to the Canarytokens server, triggering the alert.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\mimikatz.exe]
+"GlobalFlag"=dword:00000200
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SilentProcessExit\mimikatz.exe]
+"ReportingMode"=dword:00000001
+"MonitorProcess"="cmd.exe /c start /min powershell.exe -windowstyle hidden -command \"[System.Net.Dns]::GetHostAddresses('<CANARY_DNS_HOSTNAME>')\""

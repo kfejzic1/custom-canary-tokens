@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="gMiRNIdBRxD0dljsauTx">
+    <mxGraphModel dx="1188" dy="624" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="307" y="285" as="sourcePoint" />
+            <mxPoint x="256.03" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--1" value="" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="150" width="350" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="429.56999999999994" y="269.9999999999999" as="sourcePoint" />
+            <mxPoint x="510" y="270.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--4" value="" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/VM_Linux.svg;" vertex="1" parent="1">
+          <mxGeometry x="360" y="252.10000000000002" width="69.57" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="290.9" as="sourcePoint" />
+            <mxPoint x="429.56999999999994" y="289.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--5" value="" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/VirtualMachineWindows.svg;" vertex="1" parent="1">
+          <mxGeometry x="510" y="253.9" width="67.61" height="62.2" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--13" value="" style="image;points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer.svg;" vertex="1" parent="1">
+          <mxGeometry x="190" y="245" width="59.03" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--14" value="Host-Only" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="410" y="190" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--17" value="NAT" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="251.03" y="246" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--18" value="" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#7EA6E0;strokeColor=none;shape=mxgraph.alibaba_cloud.uis_ultimate_internet_service;" vertex="1" parent="1">
+          <mxGeometry x="80" y="253.9" width="54.900000000000006" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.093;entryY=0.576;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ZcsSfZm7hEKrBQcqeid--13" target="ZcsSfZm7hEKrBQcqeid--18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--20" value="Internet" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="130" y="250" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--21" value="192.168.170.3/24" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="517.61" y="316.1" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--22" value="192.168.170.2/24" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="316.1" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZcsSfZm7hEKrBQcqeid--23" value="VirtualBox" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="305" y="190" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
